@@ -23,6 +23,7 @@ Tags: reading
 16. Tragedy of Victory - Godwin Alabi-Isama
 17. The Nigerian Revolution and the Biafra War - Alexander Madiebo
 18. Thinking to Create Value - Edward de Bono
+19. Nzeogwu - Olusegun Obasanjo
 
 ### Actively Reading
 
